@@ -22,6 +22,7 @@ Skills
 Projects
 
 - Click Cart – An e-commerce website with product search and shopping cart features.
+- Stone Paper Scissors – A game build using random numbers in javascript.
 - Portfolio Website – A personal website showcasing my skills and projects.
 
 Currently Learning
